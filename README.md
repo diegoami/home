@@ -1,5 +1,10 @@
 # home
 
+The portfolio and its maintenance files moved to
+[diegoami/diegoami.github.io](https://github.com/diegoami/diegoami.github.io).
+Visit [diegoami.github.io](https://diegoami.github.io/) for the current site.
+The HTML entry points here forward old bookmarks to their new locations.
+
 A static portfolio of my open-source projects, published with GitHub Pages.
 
 - **Public page** — [`index.html`](index.html): projects grouped into **Mature
